@@ -5,7 +5,7 @@ description: "Use for every new project idea before code is written, and in any 
 
 # The Tree Method
 
-By AstelRueAym · MIT license · https://github.com/AstelRueAym/tree-method
+By Aymane Ait Ouazzaden (AstelRueAym) · MIT license · https://github.com/AstelRueAym/tree-method
 
 Version 2.0. This file is only the doorway. Read your part, not the whole method.
 

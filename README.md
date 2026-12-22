@@ -1,6 +1,6 @@
 # The Tree Method
 
-Created by **AstelRueAym**. Method by AstelRueAym, written with Claude.
+Created by **Aymane Ait Ouazzaden** ([AstelRueAym](https://github.com/AstelRueAym)). Method by Aymane Ait Ouazzaden, written with Claude.
 
 A skill for planning and building software with AI agents. It works with Claude and is written so other LLMs can follow it too.
 
