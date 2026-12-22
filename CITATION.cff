@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or build on this method, please cite it like this."
+title: "The Tree Method"
+type: software
+authors:
+  - alias: "AstelRueAym"
+repository-code: "https://github.com/AstelRueAym/tree-method"
+license: MIT
+date-released: "2026-12-22"
+abstract: "A method for planning and building software with AI agents: plan every project as one tree before coding, mirror it in the code, split work across agents by model tier, and fix bugs by zooming into one branch."

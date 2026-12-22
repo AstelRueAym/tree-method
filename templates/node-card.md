@@ -1,0 +1,11 @@
+#### B2.1 Shop prices [build]
+- Code: `branches/price/shop/` · Tests: `tests/price/shop/` · Blueprint: `blueprint/B2.1.md`
+- Job: get current prices for a list of items from the shop's site.
+- In → Out: `list[Item]` → `list[PricePoint]`
+- Language: Python, because it mostly waits for the site · Time: 40 requests × 2 s = 80 s waiting, under 3 s computing
+- Fails how: if the site blocks us or returns nothing, return [] and log a warning; B2 then falls back to B2.2's static table.
+- Security: scraped HTML is untrusted and parsed defensively; no secrets; at most one request every 2 s.
+- Usability: internal.
+- Leaves: `fetch.py` [standard] (gets the pages; test with saved HTML) · `parse.py` [standard] (pulls out the prices; test with fixtures)
+- Done when: every fixture page parses correctly and the tests pass.
+- History: 2026-11-27 created · 2026-11-28 done: `python -m pytest tests/price/shop` → 6 passed; `python run.py` → no ERROR lines
