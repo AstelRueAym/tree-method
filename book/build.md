@@ -30,6 +30,17 @@ Step 0: read PROJECT_TREE.md, trunk/contracts.py and blueprint/<ID>.md. Follow t
 After: run the node's tests and tests/test_tree_rules.py, and paste each command with what it printed. Report what changed, why, and any possible flaws or limitations. Then update the node's status and History in PROJECT_TREE.md, including that evidence.
 ```
 
+## The tree page
+
+`code/tree_page.py`, saved as `tools/tree_page.py`, shows the user the whole tree in the browser: red is to do, yellow is in progress, green is done, grey is for later. On top it lists the agents at work. A name appears when an agent gets a task and goes when the task ends. It needs Python 3.9 or newer and nothing else, whatever language the project uses.
+
+1. Tell the user what `python tools/tree_page.py install` does and run it once they agree. It adds hooks for this project to `.claude/settings.local.json` and `.codex/hooks.json`, and `remove` takes them out again. In Codex the user also types `/hooks` once and trusts them. Run it in every worktree that has its own session. Both files hold paths of one computer, so list them in `.gitignore`.
+2. `python tools/tree_page.py` opens the page. Leave it running.
+3. **Give every agent a short task name that says what it does** ("Parse the shop pages", not "worker 2"). That name is what the user sees.
+4. **Colours come from the map.** A leaf turns green when `[done]` stands behind it on its card's Leaves line, or when its whole node is [done]. In a [build] node, a leaf is yellow once its file exists.
+
+It lists agents that a session starts, not the main session itself. After a crash a name can stay for up to 6 hours.
+
 ## Code that mirrors the tree
 
 **Folders are nodes, files are leaves.**

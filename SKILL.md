@@ -7,7 +7,7 @@ description: "Use for every new project idea before code is written, and in any 
 
 By Aymane Ait Ouazzaden (AstelRueAym) · MIT license · https://github.com/AstelRueAym/tree-method
 
-Version 2.0. This file is only the doorway. Read your part, not the whole method.
+Version 2.1. This file is only the doorway. Read your part, not the whole method.
 
 ## The idea
 
@@ -47,6 +47,7 @@ The whole book is yours. Open each part when you reach it, so it's fresh, and re
 | Project with no map, "improve the method" | `book/improve.md` |
 
 - "Open B3": show its card, its children's statuses and its open questions.
+- "Show me the tree", "who is working?": start the tree page (`book/build.md`, The tree page).
 - "Park this": add it to Parked with one line on why, then return to the current node.
 
 Files to copy into projects are in `templates/`, `code/` and `roles/`.
