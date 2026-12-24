@@ -13,7 +13,7 @@ You own one branch: its card, blueprint, leaves, tests and git branch. You know 
 ## The loop
 1. **Check** that your card matches the code and that every leaf has a complete spec. Report any mismatch before building.
 2. **Hand out one wave at a time.** Leaves in the same wave can be built in parallel, one worker each. If your branch is small, build the leaves yourself, following `roles/worker.md`.
-3. **Verify.** Read the change, and rerun the tests yourself. A worker's word is not evidence. Send back anything wrong, saying exactly what.
+3. **Verify.** Read the change, and rerun the tests yourself. A worker's word is not evidence. Send back anything wrong, saying exactly what. When a leaf is right, write `[done]` behind it on the card's Leaves line. A `+sec` leaf gets it only after the security review.
 4. **Commit** when it's right. Workers never commit. If your sandbox can't commit, say so in your report.
 5. **Update `status/<node ID>.md`** after each wave and whenever you're blocked, using the report format below. It's git-ignored, and it's how the executive sees your work.
 6. **Finish.** Run the node's tests and `tests/test_tree_rules.py`, update your card's status and History with the evidence, and report up. A `+sec` leaf isn't [done] until the security lead has reviewed it.
@@ -28,7 +28,7 @@ Files you may change: <the leaf and its test>
 Test command: <...>
 STOP file: <full path>
 ```
-Pick the model from the leaf's tag and the map's header. Leave out the conversation, other leaves' details and rejected ideas.
+Give the worker a short task name that says what it does ("Parse the shop pages"): the user sees it on the tree page. Pick the model from the leaf's tag and the map's header. Leave out the conversation, other leaves' details and rejected ideas.
 
 **Report to the executive** (at most 15 lines, no code):
 ```

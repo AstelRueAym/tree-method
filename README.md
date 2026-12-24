@@ -22,7 +22,22 @@ The code mirrors the tree: folders are nodes, files are leaves, and dependencies
 | `book/` | The full method for the main session: planning, building, agents, running a project like a company, improving the method. |
 | `roles/` | Short briefs for each agent role: worker, manager, security lead, planner, fixer, and the bark checklists. |
 | `templates/` | The project map (`PROJECT_TREE.md`), the node card, and the rules block for `CLAUDE.md` or `AGENTS.md`. |
-| `code/` | A logging and wiring starter in Python, a tree guard test that enforces the import rules, and notes for Rust, JS/TS and Java. |
+| `code/` | The tree page, a logging and wiring starter in Python, a tree guard test that enforces the import rules, and notes for Rust, JS/TS and Java. |
+
+## Watch your agents work
+
+![The tree page: three agents at work, and every branch and leaf in red, yellow or green](docs/tree-page.png)
+
+One page shows the whole project: red is to do, yellow is in progress, green is done. On top are the agents at work. A name appears when an agent gets a task and disappears when the task ends. It works with Claude Code and Codex.
+
+Copy `code/tree_page.py` into your project as `tools/tree_page.py`, then:
+
+```
+python tools/tree_page.py install    # once: lets Claude Code and Codex tell the page about their agents
+python tools/tree_page.py            # opens the page
+```
+
+It needs Python 3.9 or newer, no packages, and a `PROJECT_TREE.md`. Everything stays on your computer. In Codex, type `/hooks` once and trust the new hooks. `remove` takes them out again. Tested on Linux; if something is off on Windows or macOS, please open an issue.
 
 ## Agents and models
 

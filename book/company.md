@@ -30,6 +30,7 @@ A branch with fewer than 3 leaves doesn't need a manager: the executive hands it
 
 **Seeing down, reporting up:**
 - **Visibility goes down.** Each level can read a summary of the level directly below it at any time. A worker's report is its summary. A manager keeps `status/<node ID>.md` in its worktree (git-ignored, at most 15 lines, in the report format below), and rewrites it after each wave and whenever it's blocked. The executive reads these after each wave, before each merge and when an alert arrives, not constantly.
+- **The user can watch.** The tree page (`book/build.md`) shows the map in colours and every agent at work with its task.
 - **Decisions go down.** Based on what it sees, a manager may reorder, split or reassign its own leaves, and the executive may reorder waves, split branches or change a contract. The change goes into the blueprint or the map first, then to every node it affects.
 - **Facts go up.** Lower levels don't see the discussions above them and can't change the plan, but they must report results, and must raise an **alert** immediately, without waiting for the end of the wave, when they're blocked, when the plan or a contract looks wrong, or when they find a security problem. An alert says what happened, the evidence and what it affects. It may suggest a fix, but the level above decides.
 
